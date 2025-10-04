@@ -1,0 +1,1 @@
+Ez az első teszt fájlom a GitHubhoz.
